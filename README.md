@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" width="49%" alt="My GitHub stats">
+  <img src="assets/overview.svg" width="49%" alt="My GitHub stats">
   <img src="assets/langs.svg" width="49%" alt="My public repos by main language">
 </p>
 
@@ -17,6 +17,12 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=rust,python,ts,js,java,react,nodejs,html,css,pytorch,tensorflow,opencv,docker,linux,powershell,git,github,vscode&perline=9" alt="Rust, Python, TypeScript, JavaScript, Java, React, Node.js, HTML, CSS, PyTorch, TensorFlow, OpenCV, Docker, Linux, PowerShell, Git, GitHub and VS Code">
+</p>
+
+### 🌳 My GitHub history, as a bonsai
+
+<p align="center">
+  <a href="https://github.com/egorthinks/git-bonsai"><img src="assets/bonsai-growth.gif" width="460" alt="A pixel-art bonsai grown from my GitHub history"></a>
 </p>
 
 ### 🐍 My commits, as snake food

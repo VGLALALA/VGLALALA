@@ -1,4 +1,4 @@
-// Draws assets/stats.svg and assets/langs.svg from public GitHub data.
+// Draws assets/overview.svg and assets/langs.svg from public GitHub data.
 // Run daily by .github/workflows/stats.yml.
 import { writeFileSync } from 'node:fs';
 const LOGIN = process.env.LOGIN || 'VGLALALA';
@@ -37,7 +37,7 @@ const rows = [
   ['Followers', u.followers.totalCount],
 ];
 const n = (x) => x.toLocaleString('en-US');
-card('stats.svg', 'GitHub stats', `GitHub stats: ${rows.map(([l, v]) => `${l} ${n(v)}`).join('; ')}`,
+card('overview.svg', 'GitHub stats', `GitHub stats: ${rows.map(([l, v]) => `${l} ${n(v)}`).join('; ')}`,
   rows.map(([l, v], i) => `<g class="r" style="animation-delay:${(0.15 + i * 0.12).toFixed(2)}s"><path transform="translate(26 ${61 + i * 30})" d="${icons[i]}" fill="#ff6a4a"/><text x="54" y="${75 + i * 30}" font-size="15" fill="#c9d1d9">${l}</text><text x="389" y="${75 + i * 30}" text-anchor="end" font-size="16" font-weight="700" fill="#ffffff">${n(v)}</text></g>`).join(''));
 
 // Main language of each public repository.
