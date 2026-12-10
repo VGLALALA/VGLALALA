@@ -4,7 +4,6 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=VGLALALA&label=Profile%20views&color=ff5a3c&style=for-the-badge" alt="Profile views">
-  <a href="https://github.com/VGLALALA/ReVictory-RDNA3"><img src="https://img.shields.io/github/stars/VGLALALA/ReVictory-RDNA3?style=for-the-badge&label=ReVictory%20stars&labelColor=555555&color=ff5a3c" alt="Stars on ReVictory-RDNA3"></a>
 </p>
 
 <a href="https://github.com/egorthinks/git-bonsai"><img align="right" src="assets/bonsai-growth.gif" width="390" alt="A pixel-art bonsai grown from my GitHub history"></a>
@@ -13,11 +12,11 @@
 
 - 🎓 Student at **University of Waterloo**
 
-- 🔭 Working on **[ReVictory-RDNA3](https://github.com/VGLALALA/ReVictory-RDNA3)**, which runs an Xbox Series game on AMD graphics cards
+- 🎮 **[ReVictory-RDNA3](https://github.com/VGLALALA/ReVictory-RDNA3)** <a href="https://github.com/VGLALALA/ReVictory-RDNA3/stargazers"><img src="https://img.shields.io/github/stars/VGLALALA/ReVictory-RDNA3?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on ReVictory-RDNA3"></a><br>Runs an Xbox Series game on Windows, tuned for AMD RX 7000 cards
 
-- ⚡ Built **[NOVA](https://github.com/VGLALALA/NOVA)** at Hack the North: NVIDIA, AMD and Apple GPUs rendering one job together
+- 🎯 **[UltraAimer](https://github.com/VGLALALA/UltraAimer)** <a href="https://github.com/VGLALALA/UltraAimer/stargazers"><img src="https://img.shields.io/github/stars/VGLALALA/UltraAimer?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on UltraAimer"></a><br>Low-latency FPS aimbot built on YOLOv10
 
-- ⛳ Made a DIY golf launch monitor, **[GCFive](https://github.com/VGLALALA/GCFive)**, and a swing analyzer, **[SwingIt](https://github.com/VGLALALA/SwingIt)**
+- ⛳ **[GCFive](https://github.com/VGLALALA/GCFive)** <a href="https://github.com/VGLALALA/GCFive/stargazers"><img src="https://img.shields.io/github/stars/VGLALALA/GCFive?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on GCFive"></a><br>DIY camera-based golf launch monitor
 
 - 💬 Ask me about **Rust, Python and GPUs**
 
