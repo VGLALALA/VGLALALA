@@ -12,6 +12,8 @@
 
 - 🎓 Student at **University of Waterloo**
 
+- 🍾 **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** <a href="https://github.com/skuza-oss/vodka/stargazers"><img src="https://img.shields.io/github/stars/skuza-oss/vodka?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on skuza-oss/vodka"></a><br>Contributor ([v0.7.0](https://github.com/skuza-oss/vodka/releases/tag/v0.7.0)) — AMD Radeon support for the VODKA Xbox Series compatibility layer
+
 - 🎮 **[ReVictory-RDNA3](https://github.com/VGLALALA/ReVictory-RDNA)** <a href="https://github.com/VGLALALA/ReVictory-RDNA3/stargazers"><img src="https://img.shields.io/github/stars/VGLALALA/ReVictory-RDNA3?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on ReVictory-RDNA3"></a><br>Runs an Xbox Series game on Windows, tuned for AMD RX 7000 cards
   
 - 🍸 **[vodka-rdna](https://github.com/VGLALALA/vodka-rdna)** <a href="https://github.com/VGLALALA/vodka-rdna/stargazers"><img src="https://img.shields.io/github/stars/VGLALALA/vodka-rdna?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on vodka-rdna"></a><br>The VODKA Xbox Series compatibility layer, made to run on AMD Radeon cards
