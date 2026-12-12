@@ -12,6 +12,8 @@
 
 - 🎓 Student at **University of Waterloo**
 
+- 🍸 **[vodka-rdna](https://github.com/VGLALALA/vodka-rdna)** <a href="https://github.com/VGLALALA/vodka-rdna/stargazers"><img src="https://img.shields.io/github/stars/VGLALALA/vodka-rdna?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on vodka-rdna"></a><br>The VODKA Xbox Series compatibility layer, made to run on AMD Radeon cards
+
 - 🎮 **[ReVictory-RDNA3](https://github.com/VGLALALA/ReVictory-RDNA3)** <a href="https://github.com/VGLALALA/ReVictory-RDNA3/stargazers"><img src="https://img.shields.io/github/stars/VGLALALA/ReVictory-RDNA3?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on ReVictory-RDNA3"></a><br>Runs an Xbox Series game on Windows, tuned for AMD RX 7000 cards
 
 - 🎯 **[UltraAimer](https://github.com/VGLALALA/UltraAimer)** <a href="https://github.com/VGLALALA/UltraAimer/stargazers"><img src="https://img.shields.io/github/stars/VGLALALA/UltraAimer?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on UltraAimer"></a><br>Low-latency FPS aimbot built on YOLOv10

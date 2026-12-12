@@ -1,5 +1,5 @@
 // Draws assets/overview.svg and assets/langs.svg from public GitHub data.
-// Run daily by .github/workflows/stats.yml.
+// Run hourly by .github/workflows/stats.yml.
 import { writeFileSync } from 'node:fs';
 const LOGIN = process.env.LOGIN || 'VGLALALA';
 const query = `query($u:String!){user(login:$u){
