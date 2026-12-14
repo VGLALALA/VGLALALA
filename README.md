@@ -12,7 +12,7 @@
 
 - 🎓 Student at **University of Waterloo**
 
-- 🍾 **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** <a href="https://github.com/skuza-oss/vodka/stargazers"><img src="https://img.shields.io/github/stars/skuza-oss/vodka?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on skuza-oss/vodka"></a><br>**Core contributor** — #2 contributor overall; primary author of the AMD Radeon backend (~80%) ([v0.7.0](https://github.com/skuza-oss/vodka/releases/tag/v0.7.0))
+- 🍾 **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** <a href="https://github.com/skuza-oss/vodka/stargazers"><img src="https://img.shields.io/github/stars/skuza-oss/vodka?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on skuza-oss/vodka"></a><br>**Core contributor** — primary author of the AMD Radeon backend (https://github.com/skuza-oss/vodka/releases/tag/v0.7.3))
 
 - 🎮 **[ReVictory-RDNA3](https://github.com/VGLALALA/ReVictory-RDNA)** <a href="https://github.com/VGLALALA/ReVictory-RDNA3/stargazers"><img src="https://img.shields.io/github/stars/VGLALALA/ReVictory-RDNA3?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on ReVictory-RDNA3"></a><br>Runs an Xbox Series game on Windows, tuned for AMD RX 7000 cards
   
