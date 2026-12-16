@@ -12,7 +12,7 @@
 
 - 🎓 Student at **University of Waterloo**
 
-- 🍾 **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** <a href="https://github.com/skuza-oss/vodka/stargazers"><img src="https://img.shields.io/github/stars/skuza-oss/vodka?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on skuza-oss/vodka"></a><br>**Core contributor** — primary author of the AMD Radeon backend)
+- 🍾 **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** <a href="https://github.com/skuza-oss/vodka/stargazers"><img src="https://img.shields.io/github/stars/skuza-oss/vodka?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on skuza-oss/vodka"></a><br>**Core contributor** — primary author of the AMD Radeon backend
   
 - 🍸 **[vodka-rdna](https://github.com/VGLALALA/vodka-rdna)** <a href="https://github.com/VGLALALA/vodka-rdna/stargazers"><img src="https://img.shields.io/github/stars/VGLALALA/vodka-rdna?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on vodka-rdna"></a><br>The VODKA Xbox Series compatibility layer, made to run on AMD Radeon cards
 
